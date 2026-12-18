@@ -1,0 +1,4 @@
+plugin/mk7launcher.3gx
+cups/tracks/Placeholder.szs
+cups/music/Placeholder_N.bcstm
+cups/music/Placeholder_F.bcstm

@@ -1,0 +1,3 @@
+# Files under sdmc:/mk7mod that updates delete (no longer used).
+romfs/Course/Gctr_UnderGround.szs
+plugin/MK7_AntiCheat.3gx
