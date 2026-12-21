@@ -2,3 +2,6 @@ plugin/mk7launcher.3gx
 cups/tracks/Placeholder.szs
 cups/music/Placeholder_N.bcstm
 cups/music/Placeholder_F.bcstm
+battle/tracks/GBABattleCourse4.szs
+battle/music/GBABattleCourse4_N.bcstm
+battle/music/GBABattleCourse4_F.bcstm
