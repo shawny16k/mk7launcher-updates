@@ -1,5 +1,5 @@
-# version 142
-630140eaddf7850657654ad4f60b3370c0201e683ccf89f0d2490a970eb6e251  plugin/mk7launcher.3gx
+# version 143
+0b3114b70e448b66c2c6bf8a41727c4f48968e66bf65fdf77c6c6ee686ab7944  plugin/mk7launcher.3gx
 6dfbbaf5bf3a50d509e4348482ffb499ad184b3168623075096cad8b1c031a86  cups/tracks/Placeholder.szs
 f4c7a290d60ee6297f77e9697c54f79fcfc5b4d95dfe138e31a9e748e9de0ab5  cups/music/Placeholder_N.bcstm
 58f1b96a1e80f7ee671be76af235433282ba255be3ac73847484f158a77cffae  cups/music/Placeholder_F.bcstm
