@@ -1,3 +1,14 @@
 # Files under sdmc:/mk7mod that updates delete (no longer used).
 romfs/Course/Gctr_UnderGround.szs
 plugin/MK7_AntiCheat.3gx
+cups/tracks/Placeholder.szs
+cups/music/Placeholder_N.bcstm
+cups/music/Placeholder_F.bcstm
+ghosts/replay/replay1000.dat
+ghosts/replay/replayF1000.dat
+ghosts/replay/replayS1000.dat
+ghosts/online/1000.bin
+ghosts/online/1000.old
+ghosts/online/1000.new
+ghosts/outbox/1000.gfc
+ghosts/outbox/1000.gst
