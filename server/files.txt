@@ -14,3 +14,15 @@ battle/tracks/GCNCookieLand.szs
 battle/tracks/HalloweenTown.szs
 battle/tracks/MoonviewPlaza.szs
 battle/tracks/SNESBattleCourse1.szs
+battle/music/GBABattleCourse2_F.bcstm
+battle/music/GBABattleCourse2_N.bcstm
+battle/music/GCNLuigisMansion_F.bcstm
+battle/music/GCNLuigisMansion_N.bcstm
+battle/music/WiiBlockPlaza_F.bcstm
+battle/music/WiiBlockPlaza_N.bcstm
+battle/tracks/DSTwilightHouse.szs
+battle/tracks/GBABattleCourse2.szs
+battle/tracks/GCNLuigisMansion.szs
+battle/tracks/N64BlockFort.szs
+battle/tracks/N64Skyscraper.szs
+battle/tracks/WiiBlockPlaza.szs
