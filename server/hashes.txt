@@ -1,5 +1,5 @@
-# version 174
-4f46bc8262429037e252c699232db4357e2da9cc3d8c2f8d839409507a3a2d34  plugin/mk7launcher.3gx
+# version 175
+5d3a47b94542c66f95cf81791ef337763dd3344d6ff98bad228d05243ff7632d  plugin/mk7launcher.3gx
 6dfbbaf5bf3a50d509e4348482ffb499ad184b3168623075096cad8b1c031a86  cups/tracks/Placeholder.szs
 f33d233e414553317e2157777d6e01437d1902a1702df77cd17a7588b5daefb2  cups/tracks/WiiUExcitebikeArena.szs
 f4c7a290d60ee6297f77e9697c54f79fcfc5b4d95dfe138e31a9e748e9de0ab5  cups/music/Placeholder_N.bcstm
