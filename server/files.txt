@@ -3,6 +3,8 @@ cups/tracks/Placeholder.szs
 cups/tracks/WiiUExcitebikeArena.szs
 cups/music/Placeholder_N.bcstm
 cups/music/Placeholder_F.bcstm
+cups/music/WiiUExcitebikeArena_N.bcstm
+cups/music/WiiUExcitebikeArena_F.bcstm
 battle/tracks/GBABattleCourse4.szs
 battle/music/GBABattleCourse4_N.bcstm
 battle/music/GBABattleCourse4_F.bcstm
