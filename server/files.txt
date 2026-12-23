@@ -1,5 +1,6 @@
 plugin/mk7launcher.3gx
 cups/tracks/Placeholder.szs
+cups/tracks/WiiUExcitebikeArena.szs
 cups/music/Placeholder_N.bcstm
 cups/music/Placeholder_F.bcstm
 battle/tracks/GBABattleCourse4.szs
