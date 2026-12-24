@@ -1,5 +1,5 @@
-# version 197
-ffef5cc816e97565063c0e352792e338b967aeca0bea32eb2ba11767e1d7d7b4  plugin/mk7launcher.3gx
+# version 198
+00151b2e082fc0199f39c2693e41440acc5fe4dcbf658238a3a20e0a7a8599df  plugin/mk7launcher.3gx
 f2a133885799530d1f011866b547154b198ee9aae529e1ab2bbde9c7ccd312a0  cups/tracks/DemiseOfAtlantis.szs
 f33d233e414553317e2157777d6e01437d1902a1702df77cd17a7588b5daefb2  cups/tracks/WiiUExcitebikeArena.szs
 2717288014c6888189ca96d1cb74a703d96f555981ec6b9e2ba38e23f14692d2  cups/tracks/TropicalCloudway.szs
