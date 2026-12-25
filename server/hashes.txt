@@ -1,5 +1,5 @@
-# version 219
-cb17c724256e6ef6d998028f261adcae801693a1b0096ab106901e10de920b53  plugin/mk7launcher.3gx
+# version 220
+bcd6c03f2afed4bed5e488cd06994813e4297cd624a21b00fc63f80459c76ac2  plugin/mk7launcher.3gx
 f2a133885799530d1f011866b547154b198ee9aae529e1ab2bbde9c7ccd312a0  cups/tracks/DemiseOfAtlantis.szs
 f33d233e414553317e2157777d6e01437d1902a1702df77cd17a7588b5daefb2  cups/tracks/WiiUExcitebikeArena.szs
 2717288014c6888189ca96d1cb74a703d96f555981ec6b9e2ba38e23f14692d2  cups/tracks/TropicalCloudway.szs
@@ -32,7 +32,7 @@ a1f75850194f859c6665b965a56616ae61b9c44d61dfb55bdac1f8c57c10ab60  battle/tracks/
 448e43dfccc63c4875360f987a550c82795b2d98985b91615dd7e3c0fd8a5163  battle/tracks/N64BlockFort.szs
 ca1364a06049eb0a04ecf43ec8a5b811b781c12332b882a5fc8ef54e2bcd7d07  battle/tracks/N64Skyscraper.szs
 825bad8b62e52b010aee11b1dc183f34fbcd438d2351be6c3d23a0d74759a95f  battle/tracks/WiiBlockPlaza.szs
-#size 1231927 plugin/mk7launcher.3gx
+#size 1232517 plugin/mk7launcher.3gx
 #size 1660308 cups/tracks/DemiseOfAtlantis.szs
 #size 1875300 cups/tracks/WiiUExcitebikeArena.szs
 #size 1780842 cups/tracks/TropicalCloudway.szs
