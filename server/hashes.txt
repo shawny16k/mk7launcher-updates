@@ -1,5 +1,5 @@
-# version 232
-16d0322d3e886b78b51d45d0da8eacf777837635d871dae80ef00c1d6b7c8e2d  plugin/mk7launcher.3gx
+# version 250
+5ac12d7138167ae656097e0276273c970c9aad56d18c7c82121da619362406ea  plugin/mk7launcher.3gx
 f2a133885799530d1f011866b547154b198ee9aae529e1ab2bbde9c7ccd312a0  cups/tracks/DemiseOfAtlantis.szs
 f33d233e414553317e2157777d6e01437d1902a1702df77cd17a7588b5daefb2  cups/tracks/WiiUExcitebikeArena.szs
 2717288014c6888189ca96d1cb74a703d96f555981ec6b9e2ba38e23f14692d2  cups/tracks/TropicalCloudway.szs
@@ -45,7 +45,7 @@ abe32e3cb9ad7f8c67df16bd4cbbb920b8ab8374ef51a29836ac61ae30dfc124  cups/music/Wii
 7a2079e82749d07f58779ba35b706ed3202537891400cb957f84e358d8b55aff  cups/music/PlacidPond_F.bcstm
 4c690b730bada0a80c7f2779ecb0f39632b66fa073f1ae4afdfb20eb635c924b  cups/music/SeafrontLagoon_N.bcstm
 85ee006c9ad8d21957065b69838dc668de56b458ac7aeda1a45924f2995c1438  cups/music/SeafrontLagoon_F.bcstm
-#size 1295252 plugin/mk7launcher.3gx
+#size 1375066 plugin/mk7launcher.3gx
 #size 1660308 cups/tracks/DemiseOfAtlantis.szs
 #size 1875300 cups/tracks/WiiUExcitebikeArena.szs
 #size 1780842 cups/tracks/TropicalCloudway.szs
