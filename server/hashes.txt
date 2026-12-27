@@ -1,5 +1,5 @@
-# version 254
-b956cc36e63326583450842ff0d9285bb6d88601f0160062262ca08756b687e5  plugin/mk7launcher.3gx
+# version 255
+35dda1f3043472f001cd3ee70faffd4abdeb6d6305c0d5ec280f017b86a9f1e0  plugin/mk7launcher.3gx
 f2a133885799530d1f011866b547154b198ee9aae529e1ab2bbde9c7ccd312a0  cups/tracks/DemiseOfAtlantis.szs
 f33d233e414553317e2157777d6e01437d1902a1702df77cd17a7588b5daefb2  cups/tracks/WiiUExcitebikeArena.szs
 2717288014c6888189ca96d1cb74a703d96f555981ec6b9e2ba38e23f14692d2  cups/tracks/TropicalCloudway.szs
@@ -41,11 +41,14 @@ f4e19336d023de7f9187a8c9154731f1c1b42a6a00cf37b22916c4c3b426b876  cups/music/Wii
 a80e4469a74cbeac24cc3e20eb935df9ce006febad5f071c897aa8e71d38ba93  cups/tracks/WiiLuigiCircuit.szs
 abe32e3cb9ad7f8c67df16bd4cbbb920b8ab8374ef51a29836ac61ae30dfc124  cups/music/WiiLuigiCircuit_N.bcstm
 8d1f1421e06c00724702fc4a8b93511d0ff9d77c3951ddbee56c755cd2fb67fa  cups/music/WiiLuigiCircuit_F.bcstm
+bf153233f6d6f25c0d1a48c42fe5927a11b248d967a8373a4ce45d93a5e20998  cups/tracks/SRMetalCity.szs
+3850913d8bb0474f599292d36fe3c67603c255b8f6fb3961c5295ea2c707e3ac  cups/music/SRMetalCity_N.bcstm
+4cf02d032e29ddf6eb717c3d37b9b148c2c491968700d88859ef50e9a17dfbe0  cups/music/SRMetalCity_F.bcstm
 268decfa0445a2de6028f5b6fe81a81b92f1cb451786c3a8a44d03d792fc6642  cups/music/PlacidPond_N.bcstm
 7a2079e82749d07f58779ba35b706ed3202537891400cb957f84e358d8b55aff  cups/music/PlacidPond_F.bcstm
 4c690b730bada0a80c7f2779ecb0f39632b66fa073f1ae4afdfb20eb635c924b  cups/music/SeafrontLagoon_N.bcstm
 85ee006c9ad8d21957065b69838dc668de56b458ac7aeda1a45924f2995c1438  cups/music/SeafrontLagoon_F.bcstm
-#size 1380757 plugin/mk7launcher.3gx
+#size 1387678 plugin/mk7launcher.3gx
 #size 1660308 cups/tracks/DemiseOfAtlantis.szs
 #size 1875300 cups/tracks/WiiUExcitebikeArena.szs
 #size 1780842 cups/tracks/TropicalCloudway.szs
@@ -87,6 +90,9 @@ abe32e3cb9ad7f8c67df16bd4cbbb920b8ab8374ef51a29836ac61ae30dfc124  cups/music/Wii
 #size 1638520 cups/tracks/WiiLuigiCircuit.szs
 #size 2353856 cups/music/WiiLuigiCircuit_N.bcstm
 #size 1866240 cups/music/WiiLuigiCircuit_F.bcstm
+#size 1209964 cups/tracks/SRMetalCity.szs
+#size 3601024 cups/music/SRMetalCity_N.bcstm
+#size 3235712 cups/music/SRMetalCity_F.bcstm
 #size 3112256 cups/music/PlacidPond_N.bcstm
 #size 2643488 cups/music/PlacidPond_F.bcstm
 #size 4600672 cups/music/SeafrontLagoon_N.bcstm
