@@ -38,3 +38,9 @@ cups/music/WiiToadsFactory_N.bcstm
 cups/music/WiiToadsFactory_F.bcstm
 cups/music/WiiToadsFactory_alarm.pcm
 cups/tracks/WiiLuigiCircuit.szs
+cups/music/WiiLuigiCircuit_N.bcstm
+cups/music/WiiLuigiCircuit_F.bcstm
+cups/music/PlacidPond_N.bcstm
+cups/music/PlacidPond_F.bcstm
+cups/music/SeafrontLagoon_N.bcstm
+cups/music/SeafrontLagoon_F.bcstm
