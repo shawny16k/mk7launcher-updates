@@ -31,3 +31,9 @@ battle/tracks/GCNLuigisMansion.szs
 battle/tracks/N64BlockFort.szs
 battle/tracks/N64Skyscraper.szs
 battle/tracks/WiiBlockPlaza.szs
+cups/tracks/WiiToadsFactory.szs
+cups/tracks/PlacidPond.szs
+cups/tracks/SeafrontLagoon.szs
+cups/music/WiiToadsFactory_N.bcstm
+cups/music/WiiToadsFactory_F.bcstm
+cups/music/WiiToadsFactory_alarm.pcm
