@@ -1,5 +1,5 @@
-# version 226
-bef3da66c26bd2c519b208a20ffe4d07cad7d5e62445b521fa72bac47d5872cb  plugin/mk7launcher.3gx
+# version 227
+db59f1c781bf6e43abcf1bb0ea165cfd1ba2dfd2706b0c8f8670b7d0e94b8144  plugin/mk7launcher.3gx
 f2a133885799530d1f011866b547154b198ee9aae529e1ab2bbde9c7ccd312a0  cups/tracks/DemiseOfAtlantis.szs
 f33d233e414553317e2157777d6e01437d1902a1702df77cd17a7588b5daefb2  cups/tracks/WiiUExcitebikeArena.szs
 2717288014c6888189ca96d1cb74a703d96f555981ec6b9e2ba38e23f14692d2  cups/tracks/TropicalCloudway.szs
@@ -39,7 +39,7 @@ a3cacde608bb6b2bbcdabda0de46c15e0be824ad5c9c2f32d3b0a02bdc7352f5  cups/tracks/Se
 f4e19336d023de7f9187a8c9154731f1c1b42a6a00cf37b22916c4c3b426b876  cups/music/WiiToadsFactory_F.bcstm
 54be6d21c76c685f7b40cadb1d29029ede26b2a3d62ee293afb75b9e29f9e7c3  cups/music/WiiToadsFactory_alarm.pcm
 a80e4469a74cbeac24cc3e20eb935df9ce006febad5f071c897aa8e71d38ba93  cups/tracks/WiiLuigiCircuit.szs
-#size 1254530 plugin/mk7launcher.3gx
+#size 1255101 plugin/mk7launcher.3gx
 #size 1660308 cups/tracks/DemiseOfAtlantis.szs
 #size 1875300 cups/tracks/WiiUExcitebikeArena.szs
 #size 1780842 cups/tracks/TropicalCloudway.szs
