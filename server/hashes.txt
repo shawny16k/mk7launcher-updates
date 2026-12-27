@@ -1,5 +1,5 @@
-# version 252
-694612e69207c1cb98846fd8316e84969928f0485a9e350226bbbae39b974039  plugin/mk7launcher.3gx
+# version 253
+abb52c00fb7dba5195ed841e4e195d9d2262bb021b8a866f3397c5634495ec83  plugin/mk7launcher.3gx
 f2a133885799530d1f011866b547154b198ee9aae529e1ab2bbde9c7ccd312a0  cups/tracks/DemiseOfAtlantis.szs
 f33d233e414553317e2157777d6e01437d1902a1702df77cd17a7588b5daefb2  cups/tracks/WiiUExcitebikeArena.szs
 2717288014c6888189ca96d1cb74a703d96f555981ec6b9e2ba38e23f14692d2  cups/tracks/TropicalCloudway.szs
@@ -31,7 +31,7 @@ b00b2a1411032d70570c525adcef493ee9ddc1243b8cb31a416817846985705a  battle/tracks/
 a1f75850194f859c6665b965a56616ae61b9c44d61dfb55bdac1f8c57c10ab60  battle/tracks/GCNLuigisMansion.szs
 448e43dfccc63c4875360f987a550c82795b2d98985b91615dd7e3c0fd8a5163  battle/tracks/N64BlockFort.szs
 ca1364a06049eb0a04ecf43ec8a5b811b781c12332b882a5fc8ef54e2bcd7d07  battle/tracks/N64Skyscraper.szs
-825bad8b62e52b010aee11b1dc183f34fbcd438d2351be6c3d23a0d74759a95f  battle/tracks/WiiBlockPlaza.szs
+7289b9ea18c1e97160f9a79746dee3bc983790a20e343627df171a294c637fb6  battle/tracks/WiiBlockPlaza.szs
 a57494a9766cebe4bf5e11bb1e9b4504b364ba2181f4d2831080f0ad31c0c22f  cups/tracks/WiiToadsFactory.szs
 e26cb09ca9a1a1dc6facca14ccf16ab317747d075eed7a53478568886cb7fcae  cups/tracks/PlacidPond.szs
 a3cacde608bb6b2bbcdabda0de46c15e0be824ad5c9c2f32d3b0a02bdc7352f5  cups/tracks/SeafrontLagoon.szs
@@ -45,7 +45,7 @@ abe32e3cb9ad7f8c67df16bd4cbbb920b8ab8374ef51a29836ac61ae30dfc124  cups/music/Wii
 7a2079e82749d07f58779ba35b706ed3202537891400cb957f84e358d8b55aff  cups/music/PlacidPond_F.bcstm
 4c690b730bada0a80c7f2779ecb0f39632b66fa073f1ae4afdfb20eb635c924b  cups/music/SeafrontLagoon_N.bcstm
 85ee006c9ad8d21957065b69838dc668de56b458ac7aeda1a45924f2995c1438  cups/music/SeafrontLagoon_F.bcstm
-#size 1377753 plugin/mk7launcher.3gx
+#size 1379840 plugin/mk7launcher.3gx
 #size 1660308 cups/tracks/DemiseOfAtlantis.szs
 #size 1875300 cups/tracks/WiiUExcitebikeArena.szs
 #size 1780842 cups/tracks/TropicalCloudway.szs
@@ -77,7 +77,7 @@ abe32e3cb9ad7f8c67df16bd4cbbb920b8ab8374ef51a29836ac61ae30dfc124  cups/music/Wii
 #size 859712 battle/tracks/GCNLuigisMansion.szs
 #size 842940 battle/tracks/N64BlockFort.szs
 #size 843796 battle/tracks/N64Skyscraper.szs
-#size 692556 battle/tracks/WiiBlockPlaza.szs
+#size 702061 battle/tracks/WiiBlockPlaza.szs
 #size 2398115 cups/tracks/WiiToadsFactory.szs
 #size 1702384 cups/tracks/PlacidPond.szs
 #size 2565300 cups/tracks/SeafrontLagoon.szs
