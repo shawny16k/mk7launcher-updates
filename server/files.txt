@@ -47,3 +47,5 @@ cups/music/PlacidPond_N.bcstm
 cups/music/PlacidPond_F.bcstm
 cups/music/SeafrontLagoon_N.bcstm
 cups/music/SeafrontLagoon_F.bcstm
+cups/music/TropicalCloudway_N.bcstm
+cups/music/TropicalCloudway_F.bcstm
