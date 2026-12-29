@@ -1,5 +1,10 @@
 # What each version brought, newest first. Shown in the launcher: UPDATES.
 # "== <version> | <date>", then "+ " lines; indented lines go on under the one before.
+== 275 | 29 Dec 2026
++ Launcher: everyone can choose whether to keep the custom music, not only new players
+  + You are asked once, and again when an update adds or changes music
+  + X: Custom Music still changes it at any time
++ Launcher: new menu music (Stickerbush Symphony)
 == 274 | 29 Dec 2026
 + Custom music takes 20 MB less space
   + DS Figure-8 Circuit, Tropical Cloudway, GBA Battle Course 4 and Halloween Town have smaller files

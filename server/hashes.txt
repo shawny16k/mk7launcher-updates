@@ -1,5 +1,5 @@
-# version 274
-cb8fb7a90c42e3ae299fc5bf214289a8e235d7e32e00589b3d9f1ede44cc9be4  plugin/mk7launcher.3gx
+# version 275
+bf0709f4b20b5b520443a0f68cedf9ec6216a787cde14459db3298811077cb63  plugin/mk7launcher.3gx
 f2a133885799530d1f011866b547154b198ee9aae529e1ab2bbde9c7ccd312a0  cups/tracks/DemiseOfAtlantis.szs
 f33d233e414553317e2157777d6e01437d1902a1702df77cd17a7588b5daefb2  cups/tracks/WiiUExcitebikeArena.szs
 2717288014c6888189ca96d1cb74a703d96f555981ec6b9e2ba38e23f14692d2  cups/tracks/TropicalCloudway.szs
@@ -105,4 +105,4 @@ bd250983f8e8067e790cbd525b52c475dad7669e6bad2aaa527a6253df0603e1  cups/music/DSF
 #size 3379648 cups/music/TropicalCloudway_F.bcstm
 #size 2749344 cups/music/DSFigure8Circuit_N.bcstm
 #size 3088512 cups/music/DSFigure8Circuit_F.bcstm
-#size 4580288 launcher/mk7launcher.cia
+#size 6857664 launcher/mk7launcher.cia
