@@ -1,5 +1,5 @@
-# version 273
-769ba7a0533235aeda8b276a8d6cd21a83ca1b16fa2c10798164eadb69be9f36  plugin/mk7launcher.3gx
+# version 274
+cb8fb7a90c42e3ae299fc5bf214289a8e235d7e32e00589b3d9f1ede44cc9be4  plugin/mk7launcher.3gx
 f2a133885799530d1f011866b547154b198ee9aae529e1ab2bbde9c7ccd312a0  cups/tracks/DemiseOfAtlantis.szs
 f33d233e414553317e2157777d6e01437d1902a1702df77cd17a7588b5daefb2  cups/tracks/WiiUExcitebikeArena.szs
 2717288014c6888189ca96d1cb74a703d96f555981ec6b9e2ba38e23f14692d2  cups/tracks/TropicalCloudway.szs
@@ -9,12 +9,12 @@ f33d233e414553317e2157777d6e01437d1902a1702df77cd17a7588b5daefb2  cups/tracks/Wi
 938aed415c63a00940484eb0970c62d65dd6f673bdc03c04a3d50f11026bbaa2  cups/music/WiiUExcitebikeArena_N.bcstm
 093fe4f4bcdfa8c596266dc822678ef29f4977d0bd39017d56e9ba3c4f135c81  cups/music/WiiUExcitebikeArena_F.bcstm
 9e2657ffe31a49abe381547b4a0e74c98785d01ca54562dd4d1afbef900dc756  battle/tracks/GBABattleCourse4.szs
-ca23680ccb3c03ced332e54e188ebbfe21c7d98bdcad85bc8e9d1f447f9f0922  battle/music/GBABattleCourse4_N.bcstm
-ea79aed1df6c6c969abe77a639782661030f28bf79c1a29cf9bb0853a45ee95d  battle/music/GBABattleCourse4_F.bcstm
+545c904dc8add5f192e4652ecd17436784341d95133a6310bce2b635a748dc55  battle/music/GBABattleCourse4_N.bcstm
+1198d91b32110c4241f426295d49e1d92a3bf1d7ab0a12a999ab49b9cc9c7a73  battle/music/GBABattleCourse4_F.bcstm
 57f60edb1041b8433e213322213bac95550e71dcfc3c2a55fe06851c6d38d509  battle/music/GCNCookieLand_F.bcstm
 bc924731b3865e71b4978e900b583e52af80fc98ad341b6fa96282eb0f47e31e  battle/music/GCNCookieLand_N.bcstm
-f928fec58bba7503c7c1a2e64945e11bb6d4641ae403e19d2c2ad6fcf2d7b2ab  battle/music/HalloweenTown_F.bcstm
-c40de783eca765876a1cd2822fd6c472e1fb486d3fccbdfd8f2621d79fb1762d  battle/music/HalloweenTown_N.bcstm
+27d06e284ed40f1d83e7711d49330bf17376dc9c090208f8bc6a1f1a26899b8c  battle/music/HalloweenTown_F.bcstm
+60c32da36afc91456eff9225b53843f06857c22699bcd035085e2d0baa72c19d  battle/music/HalloweenTown_N.bcstm
 a04a508d74e52ac5acf7b7665555e6fda327c7352dbab16fe22b5ae622803ac7  battle/tracks/DelfinoHarbor.szs
 049dd1c7e05dc5e45933842a27b8e96901abcab66f5feb4e58b81b5ce1100fa5  battle/tracks/GCNCookieLand.szs
 59a5538c1e6e44be039acfb71a9c5788a072ddf363caaed4489f0c2c5ac7d687  battle/tracks/HalloweenTown.szs
@@ -48,10 +48,10 @@ bf153233f6d6f25c0d1a48c42fe5927a11b248d967a8373a4ce45d93a5e20998  cups/tracks/SR
 7a2079e82749d07f58779ba35b706ed3202537891400cb957f84e358d8b55aff  cups/music/PlacidPond_F.bcstm
 4c690b730bada0a80c7f2779ecb0f39632b66fa073f1ae4afdfb20eb635c924b  cups/music/SeafrontLagoon_N.bcstm
 85ee006c9ad8d21957065b69838dc668de56b458ac7aeda1a45924f2995c1438  cups/music/SeafrontLagoon_F.bcstm
-4f164449239498b465c5a7ac495925d0a0b185871e059701b8339f127eb5c442  cups/music/TropicalCloudway_N.bcstm
-8550aec3af73c062a266d823ac52e6a272669b0f697ca9ac6e25e2cce220d2b7  cups/music/TropicalCloudway_F.bcstm
-c52f2f2f9546880bffc9f872b7cbdd2cc38bebe1898e2d926230d8eb99876c92  cups/music/DSFigure8Circuit_N.bcstm
-05a2da7bafbd4d9d581e03a372a43c2b36634198c6ccd0327b83301e860d8167  cups/music/DSFigure8Circuit_F.bcstm
+e7f808e607231fbbf7c0dfae39154fb751e75016e51a1c9a01e6a20fae86566b  cups/music/TropicalCloudway_N.bcstm
+5a1cb3ee907b3ce6526dcef538a61d729ca4f40b07a5456513088e2370c86c93  cups/music/TropicalCloudway_F.bcstm
+bd250983f8e8067e790cbd525b52c475dad7669e6bad2aaa527a6253df0603e1  cups/music/DSFigure8Circuit_N.bcstm
+2114e8fd224c866c7a59a8124b92da17dd91774fb4b404b8d4b913ffae0b13da  cups/music/DSFigure8Circuit_F.bcstm
 #size 1705135 plugin/mk7launcher.3gx
 #size 1660308 cups/tracks/DemiseOfAtlantis.szs
 #size 1875300 cups/tracks/WiiUExcitebikeArena.szs
@@ -62,12 +62,12 @@ c52f2f2f9546880bffc9f872b7cbdd2cc38bebe1898e2d926230d8eb99876c92  cups/music/DSF
 #size 2095104 cups/music/WiiUExcitebikeArena_N.bcstm
 #size 1702080 cups/music/WiiUExcitebikeArena_F.bcstm
 #size 1419024 battle/tracks/GBABattleCourse4.szs
-#size 7133120 battle/music/GBABattleCourse4_N.bcstm
-#size 4997536 battle/music/GBABattleCourse4_F.bcstm
+#size 2386912 battle/music/GBABattleCourse4_N.bcstm
+#size 2260768 battle/music/GBABattleCourse4_F.bcstm
 #size 1571840 battle/music/GCNCookieLand_F.bcstm
 #size 1871424 battle/music/GCNCookieLand_N.bcstm
-#size 3499360 battle/music/HalloweenTown_F.bcstm
-#size 3386272 battle/music/HalloweenTown_N.bcstm
+#size 2539360 battle/music/HalloweenTown_F.bcstm
+#size 2457280 battle/music/HalloweenTown_N.bcstm
 #size 1510396 battle/tracks/DelfinoHarbor.szs
 #size 571676 battle/tracks/GCNCookieLand.szs
 #size 1263592 battle/tracks/HalloweenTown.szs
@@ -101,8 +101,8 @@ c52f2f2f9546880bffc9f872b7cbdd2cc38bebe1898e2d926230d8eb99876c92  cups/music/DSF
 #size 2643488 cups/music/PlacidPond_F.bcstm
 #size 4600672 cups/music/SeafrontLagoon_N.bcstm
 #size 4680960 cups/music/SeafrontLagoon_F.bcstm
-#size 6054496 cups/music/TropicalCloudway_N.bcstm
-#size 4657408 cups/music/TropicalCloudway_F.bcstm
-#size 7825152 cups/music/DSFigure8Circuit_N.bcstm
-#size 6986784 cups/music/DSFigure8Circuit_F.bcstm
-#size 4584384 launcher/mk7launcher.cia
+#size 4393408 cups/music/TropicalCloudway_N.bcstm
+#size 3379648 cups/music/TropicalCloudway_F.bcstm
+#size 2749344 cups/music/DSFigure8Circuit_N.bcstm
+#size 3088512 cups/music/DSFigure8Circuit_F.bcstm
+#size 4580288 launcher/mk7launcher.cia

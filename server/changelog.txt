@@ -1,18 +1,22 @@
 # What each version brought, newest first. Shown in the launcher: UPDATES.
 # "== <version> | <date>", then "+ " lines; indented lines go on under the one before.
+== 274 | 29 Dec 2026
++ Custom music takes 20 MB less space
+  + DS Figure-8 Circuit, Tropical Cloudway, GBA Battle Course 4 and Halloween Town have smaller files
+  + DS Figure-8 Circuit and GBA Battle Course 4 loop without starting over
+  + Music that was too loud now matches the other tracks
++ Launcher: Launch Game and Updates are the two main buttons again. Press X for Custom Music.
 == 273 | 29 Dec 2026
-+ Launcher: custom track music is now optional
-  + New players are asked when they first open the launcher
-  + CUSTOM MUSICS installs or removes it at any time
-  + Without it, custom tracks play the original tracks' music
-+ Launcher: UPDATES shows this changelog
-+ Host Vote (was Track Vote): only the host picks, everyone else skips the cup screen. Works in battles too.
+MK7 Launcher update
+
++ Custom music is now optional: install or remove it with the new Custom Musics button
++ The Updates button now shows a changelog
++ Host Vote: only the host picks the track, everyone else skips the cup screen. Works in battles too
 + New keyboard for typing a Room ID
-+ Team battles: hitting a teammate gives a point with friendly fire on
-+ No Music option
++ Hitting a teammate gives a point when friendly fire is on
++ New No Music option
 + Hit Feed uses the game's own letters
 + New music for Tropical Cloudway and DS Figure-8 Circuit
-+ Private rooms: everyone in the room needs this version
 == 272 | 29 Dec 2026
 + Kicks and bans end online play from the menus too
 == 271 | 29 Dec 2026
