@@ -1,0 +1,117 @@
+# What each version brought, newest first. Shown in the launcher: UPDATES.
+# "== <version> | <date>", then "+ " lines; indented lines go on under the one before.
+== 273 | 29 Dec 2026
++ Launcher: custom track music is now optional
+  + New players are asked when they first open the launcher
+  + CUSTOM MUSICS installs or removes it at any time
+  + Without it, custom tracks play the original tracks' music
++ Launcher: UPDATES shows this changelog
++ Host Vote (was Track Vote): only the host picks, everyone else skips the cup screen. Works in battles too.
++ New keyboard for typing a Room ID
++ Team battles: hitting a teammate gives a point with friendly fire on
++ No Music option
++ Hit Feed uses the game's own letters
++ New music for Tropical Cloudway and DS Figure-8 Circuit
++ Private rooms: everyone in the room needs this version
+== 272 | 29 Dec 2026
++ Kicks and bans end online play from the menus too
+== 271 | 29 Dec 2026
++ Kicks and bans take effect in rooms, races and live views, with the reason and the time left
+== 268 | 28 Dec 2026
++ Room list: joining, race starts and leaving show much sooner
+== 263 | 28 Dec 2026
++ The drum beats of first place only play in Time Trials on original tracks
+== 262 | 28 Dec 2026
++ Room IDs: up to four teams
++ New music for Tropical Cloudway
+== 260 | 28 Dec 2026
++ Fixed a crash in VS Mode from the second race on
+== 259 | 28 Dec 2026
++ Friendly fire in team races and battles
+== 258 | 28 Dec 2026
++ Private rooms
++ Pause menu online
++ Team totals after every round
++ Upload Ghost
++ Hit Feed fixes
+== 257 | 27 Dec 2026
++ Joining a Room ID no longer crashes on a 2DS or Old 3DS
+== 256 | 27 Dec 2026
++ Watched ghosts meet the same traffic as in their run
+== 255 | 27 Dec 2026
++ SR Metal City has its speed and wind pipe
++ Fixed the team colours on the results screen
+== 254 | 27 Dec 2026
++ Fixed a crash with the HOME button on an Old 3DS or 2DS after Wii Toad's Factory
+== 253 | 27 Dec 2026
++ Team colours in the results
++ Shorter countdown in rooms
++ Fixed the full item list
++ Updated Wii Block Plaza
+== 252 | 27 Dec 2026
++ Room IDs: fixed a crash when the host opens the settings with A
+== 251 | 27 Dec 2026
++ Closing the game and going to the HOME Menu are safer
+== 250 | 27 Dec 2026
++ Room IDs: private rooms with a code, with their own rules, teams and rounds
++ Hit Feed update
+== 231 | 27 Dec 2026
++ Launcher: shows whether it runs on a console or an emulator
++ Time Trials: emulators have their own leaderboards
++ Hit Feed knows teams
+== 230 | 27 Dec 2026
++ Track credits: who made a custom track, shown as a race starts
+== 229 | 27 Dec 2026
++ Fixed players ending up on different tracks after a vote
+== 228 | 27 Dec 2026
++ Hit Feed option
++ Music for Wii Luigi Circuit, Placid Pond and Seafront Lagoon
+== 227 | 27 Dec 2026
++ Fixed the conveyor belts on Wii Toad's Factory in replays
+== 225 | 27 Dec 2026
++ Wii Luigi Circuit in the Golden Dash Cup
+== 224 | 26 Dec 2026
++ Wii Toad's Factory, Placid Pond and Seafront Lagoon in the Golden Dash Cup
+== 222 | 25 Dec 2026
++ Time Trials: respawn shortcuts count as glitch runs
++ Time Trials: cutting a corner no longer counts as a glitch run
+== 220 | 25 Dec 2026
++ Lap times after a Time Trials run with B
++ New best times are always submitted
+== 218 | 25 Dec 2026
++ VS Mode: track intros
+== 216 | 25 Dec 2026
++ Time Trials: glitch runs have their own leaderboard and best times
++ Ghost Data: Y switches between normal and glitch ghosts
+== 214 | 25 Dec 2026
++ Replays show the buttons and the stick (Y)
++ Ghosts keep the coins picked up in each lap
+== 210 | 25 Dec 2026
++ Community points and rankings
+== 206 | 24 Dec 2026
++ Replays on original tracks are drawn as the game does
++ Replays show the item box
++ Fixed replays of staff ghosts
++ VS Mode: the next races keep the CPUs, rules and points
+== 202 | 24 Dec 2026
++ Faster start and loading
++ Correct cup icon and video on the top screen
++ Launcher: checks the space on the SD card
+== 200 | 24 Dec 2026
++ Separate save with everything unlocked
++ Time Trials uses the original game files
++ No more lag at the finish line
++ Smoother L and R buttons
+== 196 | 24 Dec 2026
++ Extra cups in community races
++ Custom sounds outside Time Trials
++ Online Tracks option for communities
+== 191 | 23 Dec 2026
++ Launcher: new menu music
++ VS Mode in the single player menu, with custom tracks
++ Time Trials: best times are submitted by themselves
+== 185 | 23 Dec 2026
++ Boomerang Cup: Demise of Atlantis, Tropical Cloudway and DS Figure-8 Circuit
+== 178 | 23 Dec 2026
++ Watch ghosts from Ghost Data, in 3rd person
++ Online ghosts: the fastest of each track in Ghost Data
