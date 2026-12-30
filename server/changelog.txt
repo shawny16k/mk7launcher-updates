@@ -1,5 +1,14 @@
 # What each version brought, newest first. Shown in the launcher: UPDATES.
 # "== <version> | <date>", then "+ " lines; indented lines go on under the one before.
+== 276 | 30 Dec 2026
++ Change Combo: press Y on the players' list between races to pick another character and kart
+  + New option on the second page of Options (L / R). On at the start, and matched with the host's
++ The newest official Luma3DS from github.com/LumaTeam/Luma3DS is now needed. Other versions can't start the mod.
++ Fixed a crash in battles with uneven teams
++ Players who leave during the track selection keep their team in that race
++ Room messages use the game's own words in your language
++ Yellow team: brighter circles on the map
++ Private rooms: everyone in the room needs this version
 == 275 | 29 Dec 2026
 + Launcher: everyone can choose whether to keep the custom music, not only new players
   + You are asked once, and again when an update adds or changes music
