@@ -107,4 +107,4 @@ bd250983f8e8067e790cbd525b52c475dad7669e6bad2aaa527a6253df0603e1  cups/music/DSF
 #size 2749344 cups/music/DSFigure8Circuit_N.bcstm
 #size 3088512 cups/music/DSFigure8Circuit_F.bcstm
 #size 6861760 launcher/mk7launcher.cia
-#launcher 131 176f9757a3fc64bbcdd95d906bbd005e544d8e896433f22d379611f033562bd9 launcher/mk7launcher.cia
+#launcher 132 2e94420142ef94c15e12e3106d8a28ed62281d3997a57ccac3afca29c7c2e67d launcher/mk7launcher.cia
