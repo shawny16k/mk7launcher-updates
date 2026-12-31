@@ -1,5 +1,17 @@
 # What each version brought, newest first. Shown in the launcher: UPDATES.
 # "== <version> | <date>", then "+ " lines; indented lines go on under the one before.
+== 277 | 30 Dec 2026
++ 3D is always off: the top screen shows one flat picture, wherever the 3D slider is
+  + The second picture for 3D isn't drawn, copied or shown anymore
+  + Time Trials races on the original cups keep the game's own 3D
++ Ghosts aren't submitted by themselves anymore: only when you press Submit Ghost
+  + Not pressed? Upload Ghost in Ghost Data sends it later
++ An uploaded ghost's date is now when the time was set, not when it was uploaded
++ Ghost Data: the graph on the top screen shows each player's own Mii instead of a Boo
+  + They spread out so that they don't cover each other
++ Time Trials: the original cups' course videos should play smoothly in the menus
++ Launcher: updates of the launcher itself are now checked to be the real ones before they're installed
++ Launcher: the menu music is now equally loud from start to end
 == 276 | 30 Dec 2026
 + Change Combo: press Y on the players' list between races to pick another character and kart
   + New option on the second page of Options (L / R). On at the start, and matched with the host's
