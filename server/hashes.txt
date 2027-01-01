@@ -1,8 +1,8 @@
-# version 277
+# version 278
 #luma 13.5 a50bf165 0d563fcb82f066474ba7839b2be314829dde20d473290065210c255f7dda7ed9
-7d92c6e96ac674c27f2aac0f34c8492a9c379464caae134bac9c362238ab0946  plugin/mk7launcher.3gx
-f2a133885799530d1f011866b547154b198ee9aae529e1ab2bbde9c7ccd312a0  cups/tracks/DemiseOfAtlantis.szs
-f33d233e414553317e2157777d6e01437d1902a1702df77cd17a7588b5daefb2  cups/tracks/WiiUExcitebikeArena.szs
+e630642707189b07eb96450e6e9cbf49e1104d4242eec1c85556dd8c601c5fd4  plugin/mk7launcher.3gx
+347742f7d55bf9e43829088b6da246bf014892f28b102dcf4b79d45c0da2c251  cups/tracks/DemiseOfAtlantis.szs
+d7238249a1e768f0b5007b28a06f24f684b7874100beb55c2e857cb8382313cf  cups/tracks/WiiUExcitebikeArena.szs
 2717288014c6888189ca96d1cb74a703d96f555981ec6b9e2ba38e23f14692d2  cups/tracks/TropicalCloudway.szs
 87b2c120a4e8304607073b42e7edf03167b2865ff5ddd24ccadc32e38c81e89f  cups/tracks/DSFigure8Circuit.szs
 07a340270cceea41bab2839967fd1fffb229f0c8d3878c4ab370215eb1723d8d  cups/music/DemiseOfAtlantis_N.bcstm
@@ -53,8 +53,76 @@ e7f808e607231fbbf7c0dfae39154fb751e75016e51a1c9a01e6a20fae86566b  cups/music/Tro
 5a1cb3ee907b3ce6526dcef538a61d729ca4f40b07a5456513088e2370c86c93  cups/music/TropicalCloudway_F.bcstm
 bd250983f8e8067e790cbd525b52c475dad7669e6bad2aaa527a6253df0603e1  cups/music/DSFigure8Circuit_N.bcstm
 2114e8fd224c866c7a59a8124b92da17dd91774fb4b404b8d4b913ffae0b13da  cups/music/DSFigure8Circuit_F.bcstm
-#size 1737782 plugin/mk7launcher.3gx
-#size 1660308 cups/tracks/DemiseOfAtlantis.szs
+e630642707189b07eb96450e6e9cbf49e1104d4242eec1c85556dd8c601c5fd4  plugin/essentials.3gx
+ca1b8bb0bd9170edf4b2d6639457092f4b58b64ae87df654f8cdd4e0625481c9  cups/tracks/BreezechillCitadel.szs
+69798570d7f383998331463b5d7773b69678bc4c5730bf898ce0a3ba53371b01  cups/tracks/CookieVillage.szs
+9bfaa98a1d72814285f131fc24f7fdfb940b7dd333b331888e35e114272b3b59  cups/tracks/CoralCape.szs
+42be3be2f83cd66ec05fadd03e8177c38d18e102c72b7b296248ea91146599c2  cups/tracks/DKRStarCity.szs
+51062712024505f0f568b88f1fd945b06e829b55b1520161e95463c9cc9fd0b4  cups/tracks/DSBowserCastle.szs
+8888ae1e66a5a27d1cd1841c5fd7443a9af3757412678e6c686e7d8a10574e5c  cups/tracks/DSDelfinoSquare.szs
+773f156a452d52c5d4f6031e7954c84dfad4beaef52812aecd19e653977b1704  cups/tracks/DSPeachGardens.szs
+b4e61e024c1949b4f8fd8c4c73cb6ab4040ae10bc09a77938cddec1270681ded  cups/tracks/DarkMatterFortress.szs
+8f59e56c241367c695dba84327c6dc884e2c1bd77d4a29b314445868edab47b7  cups/tracks/DragonBurialGrounds.szs
+2eef7318bd9762f93ad31299a75e751ceff93bcece41d5517cccdcde8bd2ffb1  cups/tracks/FlowerbedFort.szs
+f44afa08aa41eb52abd842effe1bfd37e78c4a2902cc192917d3ff7f86b52168  cups/tracks/GBABowserCastle3.szs
+c3e910000c88bb319a0f8318a5a6a00b6bed9b98078d56240deaa5006de15656  cups/tracks/GBALakesidePark.szs
+6e6a39a889b12b8910ef6c686dcd26a56946f358804d7ca5c8ff1850098ba99e  cups/tracks/GCNMushroomBridge.szs
+a8b6a5790e07394b07355f29514dde92fbf5ffef66956bb602517882eabdd267  cups/tracks/HellPyramid.szs
+cf4313da170c09c774b320feac4afb91b8da90a07b9f00654cf2c5c507943c0a  cups/tracks/JungleRuins.szs
+5cd7e6cd46287f936fdbe9aac87cbf8ec57bb311d2816f67f7b30ace93287e59  cups/tracks/N64BowsersCastle.szs
+5233f47a1de07dd597b3af6b2e1631ef28dfe6e7dfbfb81e910dd754d3036888  cups/tracks/OrbitalOutpost.szs
+ace30329ab9a6e56bd8a4f7a06e00a31c40e659082fef6e815b31e2861091140  cups/tracks/RMXRainbowRoad1.szs
+e72e609a3c8555d44f7455417e702c2fcdea72bfae657841e4f155d09c9d44a4  cups/tracks/SNESBowserCastle3.szs
+7e43edfe26395be19f8b0de94c27f90ddb80fc8325e0344e063378b1068b2f1d  cups/tracks/SandcastlePark.szs
+5b7e1d31d4f4239376055e49bd73b664b8e3b4ff54807b72f05263ee651609b4  cups/tracks/StargazeSummit.szs
+4b77c5a2cc4251824b012be064b3922c215d8b218ed28a481f0b8bc3c2b8c868  cups/tracks/StereoMadness.szs
+ee629f635a0c7c031ef56c427c930b4dd9beed13455f3dff38c32df5af37143c  cups/tracks/SunsetRaceway.szs
+8e7c82aa8a4c3151f9d9c144ca73ae2907444c44fb5cf7543fde4600025c3c3c  cups/previews/BreezechillCitadel.tex
+0adda5040d8acaf7fa74fd66573bb3106382b59db8b3a7bcf999eec6034a85bb  cups/previews/CookieVillage.tex
+51273eb5e310a8ad722591a8cdbe49e7a7a1f719fd889f5730113ccbdd20f490  cups/previews/CoralCape.tex
+51f64512e9973723c971a7671ffe65329c91f9912c0e7b1271b780ccf95bf708  cups/previews/DKRStarCity.tex
+3efaa372264a5be2f8621356b793c621bc21061107d56155ccaa14400c9535a7  cups/previews/DSBowserCastle.tex
+95abb9a916386507e52ca8eb495700fccb6cc75766b1e59567837698983b1c48  cups/previews/DSDelfinoSquare.tex
+cec6c4b606f2e0bcd2fe91953416c24f9e6a6496d00df3a555a33b2f1d70f588  cups/previews/DSFigure8Circuit.tex
+d185907a305286a6b1c2d2a4c4d759070957b8c8ec0823a522c499cabd0817e3  cups/previews/DSPeachGardens.tex
+b1dcef560e0008cdf38988e84e04686327cc8700f49dfe12a33a369cdde7fcda  cups/previews/DarkMatterFortress.tex
+e7af329ad6eb81412f767a33b9d9a2976e1d5b8a16a0f9249ace579b9ba318ed  cups/previews/DemiseOfAtlantis.tex
+005186e6aeb2465052573af527b91640d9ec0d632bf2fdd96b38750d66c497d9  cups/previews/DragonBurialGrounds.tex
+bd782a6b0e7619b51a89df9af6c8923caf696a79520b067013306d829e153e35  cups/previews/FlowerbedFort.tex
+7c7707f7829e7b18cd4ffcf6ace936c8bce0570bf277e6316bb3939252c9f97b  cups/previews/GBABowserCastle3.tex
+88567fd99d2182dcd8d80241de9481150fb1b1cf094ab3db865f86b644671204  cups/previews/GBALakesidePark.tex
+f12340a4d607aef115b4079ac57ad64a4ab4a2710c8cc3666847478ea4dee6af  cups/previews/GCNMushroomBridge.tex
+54a4cc566a7ce9a279394af7662e9cda04a762bec8bb55679052291523468e0e  cups/previews/HellPyramid.tex
+fc64524df4844476902a0403b443957bafd29ff199fd2549855703150549fa30  cups/previews/JungleRuins.tex
+cd460e498d45d69717450fd9610aa5da012eaa2a091b918d431fecd345e42d5b  cups/previews/N64BowsersCastle.tex
+ee90ab260361f0d12607211e90efc79b1abd471ddcb353a16834144d70e611d1  cups/previews/OrbitalOutpost.tex
+05bfb986f7c892c9927f25813859bc969d0e5e645ed0a9d3d77cf3519ef16e1d  cups/previews/PlacidPond.tex
+f08b0a165daf8b163471e97ca0926a761e7089801b49d957789d486a16e1b5e4  cups/previews/RMXRainbowRoad1.tex
+ab035bebc44ae391f96617e45fa1e59a2dea7788efd709397abec89a2489ad43  cups/previews/SNESBowserCastle3.tex
+86e4239aec1e09b29fe724b0e54e2a356266d0a3e53441dc3806d928de263a3c  cups/previews/SRMetalCity.tex
+a14fe417e5153d695d404e80096670b51d0e75e05b7345dee29be02f1d9b4640  cups/previews/SandcastlePark.tex
+fd768f8cef75f4c65719a102d900de3fccfc9af2883f5c19d14a9160f37548c5  cups/previews/SeafrontLagoon.tex
+09f6dee0cec6b3e29e333d1b39912de396ae2986bdd75cca2a2f6a226b153d3d  cups/previews/StargazeSummit.tex
+fb67337ab8f5fb070e1ddb015c9c3ac0cbcec65b93ccd60decb0f988eda315d1  cups/previews/StereoMadness.tex
+bdf12af365bd094fffe5d5b2d0310a02ab4028d7fccacb35466f0dd2d187f532  cups/previews/SunsetRaceway.tex
+58231d87a077fc37c94c88e4113d0458172ef629eb25e391a7835cb53b739d72  cups/previews/TropicalCloudway.tex
+a4d91145c51356e911380f0a7b2a0bf297c9cd649dd6ddbd3e6969ff4b50e760  cups/previews/WiiLuigiCircuit.tex
+d08d221efeba36ee37b80df5c2a40d9543d6056cfe5057910d0ea157075d5e09  cups/previews/WiiToadsFactory.tex
+dd67cfa4b7287178a0826cb8eb5f6f61d6d51d2dfae28a2e27e7a509903cb058  cups/previews/WiiUExcitebikeArena.tex
+6493c2ea4bf6422fa3cd709e22ca3d7a739100c6c8b0304ef3b52bd55ef92fa0  battle/previews/DSTwilightHouse.tex
+a37ab1a34989534f28e80b7014aab1ea8642fa3e99af9d8e07062f71a7ad9c4a  battle/previews/DelfinoHarbor.tex
+7806a7fa1cae4260e1c706232fbb299cd3628179925f6e39ae62712a7f9e0064  battle/previews/GBABattleCourse2.tex
+4684a90e3f469e7253095bdc76c9783d837ae7d15d415e5e6782365908c1cd13  battle/previews/GBABattleCourse4.tex
+224229dbad8a0ce09e553fa42a0260a3be88b720ac1b6c581d2eb2b7c39d087a  battle/previews/GCNCookieLand.tex
+88a4f236fe8edaf7c266d8907c0ff71ae0e0b22378c6ddc973c99b2a18704696  battle/previews/GCNLuigisMansion.tex
+73bed9d95b85b6062b40bf8b7c5910d4e9e3fcaa5ffa107298a433d41a268f41  battle/previews/HalloweenTown.tex
+532e9649903388b5d177887ff6dcc218d7f56521b8d41d3f18d43aae2f6d528c  battle/previews/MoonviewPlaza.tex
+11de6f090999e6a2cd4140eb0a0fa20161626a105ec021878d30b01080208ab7  battle/previews/N64BlockFort.tex
+038454563abdd22bc3018b5e6c48996a1c8bbf515c025e43aff150a45f688287  battle/previews/N64Skyscraper.tex
+7521287278e42ca76ec54cf08bb714b417a973a9dc102a2697ff6dc57ad09028  battle/previews/SNESBattleCourse1.tex
+b96b02d58ba5087f774d193683b9404efcdb3e18e938fcab0565082f164acfd2  battle/previews/WiiBlockPlaza.tex
+#size 1791278 plugin/mk7launcher.3gx
+#size 1660316 cups/tracks/DemiseOfAtlantis.szs
 #size 1875300 cups/tracks/WiiUExcitebikeArena.szs
 #size 1780842 cups/tracks/TropicalCloudway.szs
 #size 2126260 cups/tracks/DSFigure8Circuit.szs
@@ -106,5 +174,73 @@ bd250983f8e8067e790cbd525b52c475dad7669e6bad2aaa527a6253df0603e1  cups/music/DSF
 #size 3379648 cups/music/TropicalCloudway_F.bcstm
 #size 2749344 cups/music/DSFigure8Circuit_N.bcstm
 #size 3088512 cups/music/DSFigure8Circuit_F.bcstm
-#size 6861760 launcher/mk7launcher.cia
-#launcher 132 2e94420142ef94c15e12e3106d8a28ed62281d3997a57ccac3afca29c7c2e67d launcher/mk7launcher.cia
+#size 1791278 plugin/essentials.3gx
+#size 2086330 cups/tracks/BreezechillCitadel.szs
+#size 1426606 cups/tracks/CookieVillage.szs
+#size 2034224 cups/tracks/CoralCape.szs
+#size 955743 cups/tracks/DKRStarCity.szs
+#size 1060184 cups/tracks/DSBowserCastle.szs
+#size 1598272 cups/tracks/DSDelfinoSquare.szs
+#size 1073387 cups/tracks/DSPeachGardens.szs
+#size 1306196 cups/tracks/DarkMatterFortress.szs
+#size 2323527 cups/tracks/DragonBurialGrounds.szs
+#size 1281439 cups/tracks/FlowerbedFort.szs
+#size 1190313 cups/tracks/GBABowserCastle3.szs
+#size 1520213 cups/tracks/GBALakesidePark.szs
+#size 2070503 cups/tracks/GCNMushroomBridge.szs
+#size 2025300 cups/tracks/HellPyramid.szs
+#size 1516354 cups/tracks/JungleRuins.szs
+#size 1677765 cups/tracks/N64BowsersCastle.szs
+#size 2406263 cups/tracks/OrbitalOutpost.szs
+#size 562191 cups/tracks/RMXRainbowRoad1.szs
+#size 1675508 cups/tracks/SNESBowserCastle3.szs
+#size 1627943 cups/tracks/SandcastlePark.szs
+#size 1388599 cups/tracks/StargazeSummit.szs
+#size 752028 cups/tracks/StereoMadness.szs
+#size 1027099 cups/tracks/SunsetRaceway.szs
+#size 131080 cups/previews/BreezechillCitadel.tex
+#size 131080 cups/previews/CookieVillage.tex
+#size 131080 cups/previews/CoralCape.tex
+#size 131080 cups/previews/DKRStarCity.tex
+#size 131080 cups/previews/DSBowserCastle.tex
+#size 131080 cups/previews/DSDelfinoSquare.tex
+#size 131080 cups/previews/DSFigure8Circuit.tex
+#size 131080 cups/previews/DSPeachGardens.tex
+#size 131080 cups/previews/DarkMatterFortress.tex
+#size 131080 cups/previews/DemiseOfAtlantis.tex
+#size 131080 cups/previews/DragonBurialGrounds.tex
+#size 131080 cups/previews/FlowerbedFort.tex
+#size 131080 cups/previews/GBABowserCastle3.tex
+#size 131080 cups/previews/GBALakesidePark.tex
+#size 131080 cups/previews/GCNMushroomBridge.tex
+#size 131080 cups/previews/HellPyramid.tex
+#size 131080 cups/previews/JungleRuins.tex
+#size 131080 cups/previews/N64BowsersCastle.tex
+#size 131080 cups/previews/OrbitalOutpost.tex
+#size 131080 cups/previews/PlacidPond.tex
+#size 131080 cups/previews/RMXRainbowRoad1.tex
+#size 131080 cups/previews/SNESBowserCastle3.tex
+#size 131080 cups/previews/SRMetalCity.tex
+#size 131080 cups/previews/SandcastlePark.tex
+#size 131080 cups/previews/SeafrontLagoon.tex
+#size 131080 cups/previews/StargazeSummit.tex
+#size 131080 cups/previews/StereoMadness.tex
+#size 131080 cups/previews/SunsetRaceway.tex
+#size 131080 cups/previews/TropicalCloudway.tex
+#size 131080 cups/previews/WiiLuigiCircuit.tex
+#size 131080 cups/previews/WiiToadsFactory.tex
+#size 131080 cups/previews/WiiUExcitebikeArena.tex
+#size 65544 battle/previews/DSTwilightHouse.tex
+#size 65544 battle/previews/DelfinoHarbor.tex
+#size 65544 battle/previews/GBABattleCourse2.tex
+#size 65544 battle/previews/GBABattleCourse4.tex
+#size 65544 battle/previews/GCNCookieLand.tex
+#size 65544 battle/previews/GCNLuigisMansion.tex
+#size 65544 battle/previews/HalloweenTown.tex
+#size 65544 battle/previews/MoonviewPlaza.tex
+#size 65544 battle/previews/N64BlockFort.tex
+#size 65544 battle/previews/N64Skyscraper.tex
+#size 65544 battle/previews/SNESBattleCourse1.tex
+#size 65544 battle/previews/WiiBlockPlaza.tex
+#size 7230400 launcher/mk7launcher.cia
+#launcher 133 5407d876584b122eea2676abf794a39e10140da5494cc1d316581c9aebddf647 launcher/mk7launcher.cia

@@ -1,5 +1,39 @@
 # What each version brought, newest first. Shown in the launcher: UPDATES.
 # "== <version> | <date>", then "+ " lines; indented lines go on under the one before.
+== 278 | January 2027
+Essentials for MK7
+
++ New name and look: the launcher is now Essentials for MK7.
++ Launcher: when it needs an update, a repair or a newer Luma3DS before launching, press Y right there to do it.
++ New cup lineup, with two new tracks: SNES Bowser Castle 3 and Stereo Madness (in place of Dark Star Castle).
++ Course previews: a picture of every custom track and battle arena on the cup screens, track lists, battle lists and the "course selected" screen, offline and online.
++ Cup screen: L / R and the D-pad move one cup at a time, with the highlight staying in place, as in CTGP-7. Also online.
++ Credits for every custom track and arena, shown while the race gets ready.
++ Free Fly Cam (Options, page 2): fly the camera around in Time Trials. Runs with it on aren't saved or uploaded. Based on Fishguy6564's free camera code.
+
+Ghost Data
++ X: watch a ghost as a replay.
++ R: switch between normal and glitch ghosts.
++ Y: Ghost Info, with the ghost's place, date, splits, coins and mushrooms per lap, and combo.
++ Delete your own ghost from its info box (a copy is kept on the SD card; your online time stays).
++ The graph's times now fit each custom track's ghosts.
+
+Online
++ Modified track files can't be used online. The game's message names the track, so it can be repaired in the launcher.
++ Quit in the pause menu leaves at once.
++ Normal Worldwide: launcher players never disconnect players without the launcher.
++ Joining a friend in a normal Worldwide no longer brings community tracks or arenas into it.
++ The online room list shows the custom track or arena being played.
+
+Fixes
+- Track name marks (WiiU, RMX, SR, DKR) no longer change characters in players' names.
+- Cup name and tracks now follow the highlight online after pressing R.
+- GCN Dino Dino Jungle: gliding over the mountain no longer counts as a glitch. The respawn shortcut still does.
+- VS Mode: the track list shows the course pictures too.
+- Options page 2: A on Change Combo stops on Free Fly Cam.
+- Custom tracks whose music has more or fewer channels than their slot's no longer crash or freeze.
+- Japanese and other regions: previews, Free Fly Cam, track marks and the graph now work.
+- More free memory for the plugin, and safer HOME Menu use on Old 3DS.
 == 277 | 30 Dec 2026
 + 3D is always off: the top screen shows one flat picture, wherever the 3D slider is
   + The second picture for 3D isn't drawn, copied or shown anymore
