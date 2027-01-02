@@ -1,5 +1,14 @@
 # What each version brought, newest first. Shown in the launcher: UPDATES.
 # "== <version> | <date>", then "+ " lines; indented lines go on under the one before.
+== 279 | January 2027
+Essentials for MK7
+
+Online
++ Private rooms: joining during a race or battle now shows it on the right custom track or arena.
+
+Fixes
+- Private rooms: joining during a race or battle no longer gets stuck on "Please wait" or disconnects you.
+
 == 278 | January 2027
 Essentials for MK7
 
