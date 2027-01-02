@@ -1,5 +1,11 @@
 # What each version brought, newest first. Shown in the launcher: UPDATES.
 # "== <version> | <date>", then "+ " lines; indented lines go on under the one before.
+== 283 | January 2027
+Essentials for MK7
+
++ Track credits are back (offline): a custom track's name and who made it, in the game's own banner as the course is shown before a race.
++ Battles have no course intro, so a custom arena's credits show at the bottom of the touch screen during the countdown instead, and slide away at GO.
+
 == 282 | January 2027
 Essentials for MK7
 
