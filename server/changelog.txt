@@ -1,5 +1,13 @@
 # What each version brought, newest first. Shown in the launcher: UPDATES.
 # "== <version> | <date>", then "+ " lines; indented lines go on under the one before.
+== 280 | January 2027
+Essentials for MK7
+
++ Jungle Ruins is now in the Barrel Cup, and Placid Pond in the Mini Cup.
+
+Fixes
+- Jungle Ruins no longer crashes: it now plays in the GCN Dino Dino Jungle slot it was made for.
+
 == 279 | January 2027
 Essentials for MK7
 
