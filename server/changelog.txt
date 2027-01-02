@@ -1,5 +1,11 @@
 # What each version brought, newest first. Shown in the launcher: UPDATES.
 # "== <version> | <date>", then "+ " lines; indented lines go on under the one before.
+== 281 | January 2027
+Essentials for MK7
+
+Fixes
+- GBA Bowser Castle 3, SNES Bowser Castle 3, DS Bowser Castle and Hell Pyramid no longer crash online.
+
 == 280 | January 2027
 Essentials for MK7
 
