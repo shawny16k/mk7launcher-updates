@@ -1,5 +1,15 @@
 # What each version brought, newest first. Shown in the launcher: UPDATES.
 # "== <version> | <date>", then "+ " lines; indented lines go on under the one before.
+== 282 | January 2027
+Essentials for MK7
+
++ SR Metal City is fast online too, like offline.
++ Smoother race starts: the track credits banner is gone (it made heavy tracks drop frames), and the track file check waits until the race is under way.
+
+Fixes
+- A crash at the end of a round without teams, after a round with teams, is fixed.
+- Private rooms: the "Start" button no longer flashes for players who aren't first.
+
 == 281 | January 2027
 Essentials for MK7
 
